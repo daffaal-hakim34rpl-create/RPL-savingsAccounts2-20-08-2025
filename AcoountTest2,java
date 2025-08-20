@@ -1,0 +1,23 @@
+public class AccountTest2 {
+    public static void main(String[] args){
+SavingsAccount2 sa0001 = new SavingsAccount();
+System.out.println("--- Transaksi Riyu >:) ---")
+sa0001.name = "Riyu";
+sa0001.deposit(50000);
+sa0001.balance += sa0001.calcInterest();
+sa0001.withdraw(1000);
+System.out.println("saldo setelah : "+sa0001.balance);
+
+SavingAccount2 sa2 = new SavingAccount2();
+
+System.out.println("--- Transaksi Daffa =D ---");
+sa0002.name = "Daffa";
+sa0002.deposit(10000);
+sa0002.balance += sa2.calcInterest();
+sa0002.withdraw(500);
+System.out.println("saldo setelah : "+sa0002.balance);
+
+
+
+}//end class AccountTest2
+}
